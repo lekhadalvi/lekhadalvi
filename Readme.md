@@ -15,7 +15,7 @@ Building secure full-stack applications, with a focus on application security, s
 
 ## 🚀 About Me
 
-- 🎓 B.Sc. in **Digital Forensics and Cybersecurity** at Elphinstone College, Mumbai (2024 - 2027), **CGPA 9.98 / 10**
+- 🎓 B.Sc. in **Digital Forensics and Cybersecurity** at Elphinstone College, Mumbai 
 - 🔐 Hands-on with **JWT authentication, REST API security, OTP verification and secure coding practices**
 - 💻 Former **Full Stack Developer Intern at BizDateUp** (Oct 2025 - Jul 2026): built and maintained five production apps with React.js, Next.js and TypeScript
 - ☁️ Deployed projects on **AWS (S3, CloudFront)** and worked with **Google Cloud Platform**
